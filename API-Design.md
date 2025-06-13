@@ -16,4 +16,4 @@ As Vivantio is a process driven application, we have adopted an RPC-style API, r
 It is crucial to understand how Update endpoints work to avoid losing data. The Vivantio API Update methods work in a similar way to the way the REST PUT method works, ie the whole object needs sending, with every field populated with either an existing or changed value. The Vivantio API Update methods do **NOT** currently support updating individual fields in the way that the PATCH method does.
 
 # Error Handling
-If an API call is successfully received but the operation then fails, a JSON response is passed back with a `"Successful": false` property and an `"ErrorMessages"` array proerty with details of the error.
+If an API call is successfully received but the operation then fails, a JSON response is passed back with a `"Successful": false` property and an `"ErrorMessages"` array property with details of the error.
